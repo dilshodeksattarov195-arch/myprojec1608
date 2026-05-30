@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "validatorpelete",
+        "uuid": 9167208,
+        "checksum": "y3aejh"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
